@@ -1,4 +1,4 @@
-Welcome to the ops-102 wiki!
+
 What is the BIOS?
 BIOS is a system utility program which loads the operating system when computer is switched on. The BIOS also performs some initial diagnostic test and initialize the hardware during the booting process.
 
