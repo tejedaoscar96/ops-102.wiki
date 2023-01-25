@@ -1,9 +1,12 @@
 
+https://www.learncomputerscienceonline.com/bios/
+
+
 What is the BIOS?
 BIOS is a system utility program which loads the operating system when computer is switched on. The BIOS also performs some initial diagnostic test and initialize the hardware during the booting process.
 
 Use analogies from your previous background to explain what happens during the booting process?
-
+Bis is loaded -> POST is completed -> Operating system is loaded -> System configuration is accomplished -> System utilities are loaded -> User is authenticated
 
 What is the “Power On Self Test”?
 The "Power on self test" checks the computer systems internal hardware components for compatibility. connection and ensures that no errors exist before loading the operating system. 
